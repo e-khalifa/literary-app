@@ -1,0 +1,45 @@
+
+[
+  {
+    "id": "piece-001",
+    "title": "Tist",
+    "contentType": "story",
+    "genre": "Gothic Fiction",
+    "description": "A psychological tale of guilt, paranoia, and an increasingly troubled narrator.",
+    "actualContent": "TRUE! — nervous — very, very dreadfully nervous I had been and am; but why will you say that I am mad? The disease had sharpened my senses — not destroyed — not dulled them. Above all was the sense of hearing acute. I heard all things in the heaven and in the earth. I heard many things in hell. How, then, am I mad? Hearken! and observe how healthily — how calmly I can tell you the whole story.",
+    "publicationDate": "1843-01-01",
+    "author": "Edgar Allan Poe"
+  },
+  {
+    "id": "piece-002",
+    "title": "Hope is the Thing with Feathers",
+    "contentType": "poem",
+    "genre": "Lyric Poetry",
+    "description": "A poem exploring hope through the metaphor of a small bird that persists through difficult circumstances.",
+    "actualContent": "Hope is the thing with feathers —\nThat perches in the soul —\nAnd sings the tune without the words —\nAnd never stops — at all —\n\nAnd sweetest — in the Gale — is heard —\nAnd sore must be the storm —\nThat could abash the little Bird\nThat kept so many warm —",
+    "publicationDate": "1891-01-01",
+        "author": "Edgar Allan Poe"
+
+  },
+  {
+    "id": "piece-003",
+    "title": "The Raven",
+    "contentType": "poem",
+    "genre": "Gothic Poetry",
+        "author": "Edgar Allan Poe"
+,
+    "description": "A haunting poem about grief, memory, and the inability to escape loss.",
+    "actualContent": "Once upon a midnight dreary, while I pondered, weak and weary,\nOver many a quaint and curious volume of forgotten lore —\nWhile I nodded, nearly napping, suddenly there came a tapping,\nAs of some one gently rapping, rapping at my chamber door.",
+    "publicationDate": "1845-01-01"
+  },
+  {
+    "id": "piece-004",
+    "title": "The Gift of the Magi",
+    "contentType": "story",
+    "genre": "Short Fiction",
+    "description": "A story about love, sacrifice, and the unexpected meaning of giving.",
+    "actualContent": "One dollar and eighty-seven cents. That was all. And sixty cents of it was in pennies. Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one's cheeks burned with the silent imputation of parsimony that such close dealing implied.",
+    "publicationDate": "1905-12-10",
+    "author": "Edgar Allan Poe"
+  }
+]
